@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite YouTube Videos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <div class="brand">
+                <span class="logo">▶</span>
+                MyWatchlist
+            </div>
+            <span class="collection">PERSONAL COLLECTION</span>
+        </header>
+
+        <section class="intro">
+            <h1>My Favourite YouTube Videos</h1>
+            <p>A little collection of things I love watching.</p>
+        </section>
+
+        <!-- Carousel -->
+
+        <section class="carousel">
+
+            <input type="radio" name="slide" id="slide1" checked>
+            <input type="radio" name="slide" id="slide2">
+            <input type="radio" name="slide" id="slide3">
+
+            <div class="slides">
+
+                <!-- Slide 1 -->
+
+                <article class="slide first">
+                    <span class="eyebrow">01 / FEATURED THIS WEEK</span>
+                    <h2>Top Video of the Week</h2>
+                    <p>Something worth adding to your watchlist.</p>
+                    <a href="https://www.youtube.com/results?search_query=popular+videos"
+                        target="_blank" rel="noopener noreferrer">
+                        Explore videos ↗
+                    </a>
+                </article>
+
+                <!-- Slide 2 -->
+
+                <article class="slide second">
+                    <span class="eyebrow">02 / LEARN SOMETHING NEW</span>
+                    <h2>New Coding Video</h2>
+                    <p>Build something cool with HTML and CSS.</p>
+                    <a href="https://www.youtube.com/results?search_query=html+css+tutorial+for+beginners"
+                        target="_blank" rel="noopener noreferrer">
+                        Explore videos ↗
+                    </a>
+                </article>
+
+                <!-- Slide 3 -->
+
+                <article class="slide third">
+                    <span class="eyebrow">03 / ON REPEAT</span>
+                    <h2>Favourite Music Video</h2>
+                    <p>Take a break and enjoy some good music.</p>
+                    <a href="https://www.youtube.com/results?search_query=music+videos"
+                        target="_blank" rel="noopener noreferrer">
+                        Explore videos ↗
+                    </a>
+                </article>
+
+            </div>
+
+            <!-- Carousel Navigation -->
+
+            <div class="arrows arrows1">
+                <label for="slide3" class="prev">&#10094;</label>
+                <label for="slide2" class="next">&#10095;</label>
+            </div>
+
+            <div class="arrows arrows2">
+                <label for="slide1" class="prev">&#10094;</label>
+                <label for="slide3" class="next">&#10095;</label>
+            </div>
+
+            <div class="arrows arrows3">
+                <label for="slide2" class="prev">&#10094;</label>
+                <label for="slide1" class="next">&#10095;</label>
+            </div>
+
+            <!-- Carousel Indicators -->
+
+            <div class="dots">
+                <label for="slide1"></label>
+                <label for="slide2"></label>
+                <label for="slide3"></label>
+            </div>
+
+        </section>
+
+        <!-- Video Cards -->
+
+        <div class="section-heading">
+            <h2>Explore my favourites</h2>
+            <span>03 categories</span>
+        </div>
+
+        <section class="video-grid">
+
+            <article class="video-card">
+
+                <div class="thumbnail coding">
+                    <span>&lt;/&gt;</span>
+                </div>
+
+                <div class="card-content">
+                    <span class="category">EDUCATION</span>
+                    <h3>Coding Tutorial</h3>
+                    <p>
+                        Learn HTML and CSS in one hour.
+                        Perfect for beginners.
+                    </p>
+                    <a class="watch"
+                        href="https://www.youtube.com/results?search_query=html+css+one+hour+tutorial"
+                        target="_blank" rel="noopener noreferrer">
+                        ▶ &nbsp; Watch now
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="video-card">
+
+                <div class="thumbnail music">
+                    <span>♫</span>
+                </div>
+
+                <div class="card-content">
+                    <span class="category">MUSIC</span>
+                    <h3>Music Video</h3>
+                    <p>
+                        My favourite songs of the month.
+                        Made to be played on repeat.
+                    </p>
+                    <a class="watch"
+                        href="https://www.youtube.com/results?search_query=music+videos"
+                        target="_blank" rel="noopener noreferrer">
+                        ▶ &nbsp; Watch now
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="video-card">
+
+                <div class="thumbnail funny">
+                    <span>☺</span>
+                </div>
+
+                <div class="card-content">
+                    <span class="category">ENTERTAINMENT</span>
+                    <h3>Funny Clips</h3>
+                    <p>
+                        Funny animal clips to brighten
+                        your day after studying.
+                    </p>
+                    <a class="watch"
+                        href="https://www.youtube.com/results?search_query=funny+animal+clips"
+                        target="_blank" rel="noopener noreferrer">
+                        ▶ &nbsp; Watch now
+                    </a>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Footer -->
+
+        <footer>
+            Copyright © Kirtana
+            <span>Made with HTML &amp; CSS</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
